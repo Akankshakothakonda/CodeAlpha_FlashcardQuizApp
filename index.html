@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Flashcard Quiz</h1>
+        <p>Learn something new, one card at a time!</p>
+    </header>
+
+    <main class="container">
+
+        <section class="progress-section">
+            <span id="cardCount">Card 1 of 5</span>
+            <span id="progressText">0% completed</span>
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+        </section>
+
+        <section class="flashcard">
+            <span class="card-label" id="cardLabel">QUESTION</span>
+            <h2 id="cardContent">What is HTML?</h2>
+            <button id="showAnswerBtn">Show Answer</button>
+        </section>
+
+        <section class="navigation">
+            <button id="prevBtn" class="secondary">← Previous</button>
+            <button id="nextBtn" class="primary">Next →</button>
+        </section>
+
+        <section class="actions">
+            <button id="addBtn">＋ Add Card</button>
+            <button id="editBtn">✏️ Edit Card</button>
+            <button id="deleteBtn">🗑 Delete Card</button>
+        </section>
+
+        <section id="formSection" class="form-section hidden">
+            <h2 id="formTitle">Add New Flashcard</h2>
+
+            <form id="cardForm">
+                <label for="questionInput">Question</label>
+                <textarea id="questionInput"
+                    placeholder="Enter your question..." required></textarea>
+
+                <label for="answerInput">Answer</label>
+                <textarea id="answerInput"
+                    placeholder="Enter your answer..." required></textarea>
+
+                <div class="form-actions">
+                    <button type="submit" class="primary">Save Card</button>
+                    <button type="button" id="cancelBtn" class="secondary">
+                        Cancel
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <footer>
+            <p>Made with ❤️ | CodeAlpha Internship Project</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
